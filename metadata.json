@@ -1,0 +1,6 @@
+{
+  "name": "Urban Cart",
+  "description": "Urban Cart is a premium full-stack e-commerce catalog featuring client-side routing, modular UI, an interactive AI Personal Stylist, shopping controls, secure checkout simulation, and a full admin management suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
